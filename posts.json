@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-ixG6lq8F5Tc",
+      "source": "youtube",
+      "title": "McDonald's Everything Sundae McFlurry...The Vanlife Review",
+      "url": "https://www.youtube.com/watch?v=ixG6lq8F5Tc",
+      "date": "2026-11-29",
+      "thumbnail": "https://i.ytimg.com/vi/ixG6lq8F5Tc/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-mEirrKvXgu4",
       "source": "youtube",
