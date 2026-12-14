@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-djFY0OPdQHk",
+      "source": "youtube",
+      "title": "McDonald's Cookie Butter Coffee Frapp\u00e9... The Vanlife Review",
+      "url": "https://www.youtube.com/watch?v=djFY0OPdQHk",
+      "date": "2026-12-14",
+      "thumbnail": "https://i.ytimg.com/vi/djFY0OPdQHk/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-Ypypn4rB_zw",
       "source": "youtube",
