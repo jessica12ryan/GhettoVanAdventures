@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-5rgthiGI3CE",
+      "source": "youtube",
+      "title": "Sunkist Grape Soda... The Vanlife Review",
+      "url": "https://www.youtube.com/watch?v=5rgthiGI3CE",
+      "date": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/5rgthiGI3CE/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-djFY0OPdQHk",
       "source": "youtube",
