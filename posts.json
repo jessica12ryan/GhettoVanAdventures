@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-akXdBBCPsts",
+      "source": "youtube",
+      "title": "Different Vanlife",
+      "url": "https://www.youtube.com/watch?v=akXdBBCPsts",
+      "date": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/akXdBBCPsts/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-5rgthiGI3CE",
       "source": "youtube",
