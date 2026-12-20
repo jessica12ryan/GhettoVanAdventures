@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-PFsKCX5EnAI",
+      "source": "youtube",
+      "title": "Drinking And Driving \ufffcIs Big #vanlife",
+      "url": "https://www.youtube.com/shorts/PFsKCX5EnAI",
+      "date": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/PFsKCX5EnAI/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-akXdBBCPsts",
       "source": "youtube",
