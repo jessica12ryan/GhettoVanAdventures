@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-D4Z6IqwPA78",
+      "source": "youtube",
+      "title": "The Winter Solstice Has Arrived",
+      "url": "https://www.youtube.com/watch?v=D4Z6IqwPA78",
+      "date": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/D4Z6IqwPA78/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-PFsKCX5EnAI",
       "source": "youtube",
