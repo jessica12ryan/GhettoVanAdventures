@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-LVuo49fpLpw",
+      "source": "youtube",
+      "title": "Merry Christmas Everyone",
+      "url": "https://www.youtube.com/watch?v=LVuo49fpLpw",
+      "date": "2026-12-24",
+      "thumbnail": "https://i.ytimg.com/vi/LVuo49fpLpw/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-D4Z6IqwPA78",
       "source": "youtube",
