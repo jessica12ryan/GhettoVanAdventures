@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-UrhObg-Awsw",
+      "source": "youtube",
+      "title": "Vanlife Walk And Talk",
+      "url": "https://www.youtube.com/watch?v=UrhObg-Awsw",
+      "date": "2026-12-26",
+      "thumbnail": "https://i.ytimg.com/vi/UrhObg-Awsw/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-LVuo49fpLpw",
       "source": "youtube",
