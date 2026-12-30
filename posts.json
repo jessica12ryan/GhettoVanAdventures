@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-E1HyYiRMTHM",
+      "source": "youtube",
+      "title": "Warm Vanlife Clothes",
+      "url": "https://www.youtube.com/watch?v=E1HyYiRMTHM",
+      "date": "2026-12-30",
+      "thumbnail": "https://i.ytimg.com/vi/E1HyYiRMTHM/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-RrheXyNMVdc",
       "source": "youtube",
