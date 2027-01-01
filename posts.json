@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "channelId": "UC10tXd2bgXh1sFqG89shP5w",
   "sources": {
     "youtube": "https://www.youtube.com/@ghettovanadventures",
@@ -7,6 +7,15 @@
     "instagram": "https://www.instagram.com/ghettovanadventures/"
   },
   "posts": [
+    {
+      "id": "yt-0Whec9pRZtc",
+      "source": "youtube",
+      "title": "Happy #VANLIFE New Year",
+      "url": "https://www.youtube.com/watch?v=0Whec9pRZtc",
+      "date": "2027-01-01",
+      "thumbnail": "https://i.ytimg.com/vi/0Whec9pRZtc/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "id": "yt-E1HyYiRMTHM",
       "source": "youtube",
